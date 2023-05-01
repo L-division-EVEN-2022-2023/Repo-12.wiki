@@ -1,6 +1,6 @@
 ## *Wiki Pages* ##
 - [Home]()
-- ### [O.ED]() ###
+- ### [O.ED](https://docs.google.com/spreadsheets/d/1ivA7Mq_dyHYUyqpJPAkRio5WmVF4b4gk/edit?usp=share_link&ouid=104572910142976600499&rtpof=true&sd=true) ###
 - ### [1. Team Information]() ###
 - ### [2. GATHERING PERTINENT INFORMATION]() ###
 ### 3. PROBLEM DEFINITION ###
