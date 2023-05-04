@@ -1,5 +1,5 @@
 ## *Wiki Pages* ##
-- [Home]()
+- ### [Home]() ### 
 - ### [O.ED]() ###
 - ### [1. Team Information]() ###
 - ### [2. GATHERING PERTINENT INFORMATION]() ###
