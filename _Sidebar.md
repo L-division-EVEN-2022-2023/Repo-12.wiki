@@ -1,7 +1,7 @@
 ## Wiki Pages ##
 - ### [Home]() ### 
 - ### [O.ED]() ###
-- ### [1. Team Information]() ###
+- ### [1. Team Information](https://github.com/L-division-EVEN-2022-2023/Repo-12/wiki/1.Team-information) ###
 - ### [2. GATHERING PERTINENT INFORMATION]() ###
 ### 3. PROBLEM DEFINITION ###
 - [Need statement ]()
