@@ -1,4 +1,4 @@
-## *Wiki Pages* ##
+## Wiki Pages ##
 - ### [Home]() ### 
 - ### [O.ED]() ###
 - ### [1. Team Information]() ###
