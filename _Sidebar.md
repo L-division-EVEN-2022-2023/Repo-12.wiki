@@ -6,13 +6,16 @@
 ### 3. PROBLEM DEFINITION ###
 - [Need statement ]()
 - [PROBLEM DEEFINITION]()
-- [  3.1 Question and answers ]()
-- [  3.2 Objective:-]()
-- [  Problem definition 1.1:]()
-- [  3.3 Constraints:-]()
-- [  Problem definition 1.2:]()
-- [  Functions:-]()
-- [  Problem definition 1.3:]()
+- [3.1 Question and answers ]()
+- [3.2 Objective:-]()
+
+- [Problem definition 1.1:]()
+
+- [3.3 Constraints:-]()
+
+- [Problem definition 1.2:]()
+- [Functions:-]()
+- [Problem definition 1.3:]()
 ### 4. CONCEPT GENERATION ###
 - [4.1 ESTABLISHING FUNCTIONS]()
 - [4.2 FUNCTION TREE]()
